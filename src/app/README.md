@@ -1,3 +1,4 @@
+(Assignment Project 1 of Phase 1)
 Henna Solutions - Employee Management (Angular Project)
 ______________________________________________________
 Project Overview :
