@@ -1,0 +1,22 @@
+
+    <h2> Add Employee</h2>
+
+    <form (ngSubmit)="onSubmit()">
+
+        <label>Employee ID</label>
+        <input type="text" [(ngModel)]="employee.id" name="id" placeholder="Enter Employee ID">
+
+        <label>Name</label>
+        <input type="text" [(ngModel)]="employee.name" name="name" placeholder="Enter Name">
+
+        <label>Department</label>
+        <input type="text" [(ngModel)]="employee.department" name="department" placeholder="Enter Department">
+
+        <label>Designation</label>
+        <input type="text" [(ngModel)]="employee.designation" name="designation" placeholder="Enter Designation">
+
+        <label>Salary</label>
+        <input type="text" [(ngModel)]="employee.salary" name="salary" placeholder="Enter Salray">
+
+        <button type="button" (click)="onSubmit()">Save</button>
+    </form>

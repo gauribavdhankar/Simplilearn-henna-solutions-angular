@@ -1,0 +1,46 @@
+/* Form container */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Labels */
+label {
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+/* Inputs */
+input {
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Row alignment (for better layout) */
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 15px;
+}
+
+/* Full width fields (optional if needed) */
+form button {
+  grid-column: span 2;
+}
+
+/* Save button */
+button[type="button"] {
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Hover */
+button[type="button"]:hover {
+  background-color: #1e8449;
+}
